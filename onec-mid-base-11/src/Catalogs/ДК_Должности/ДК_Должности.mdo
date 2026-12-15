@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="37ce4ed4-bf39-4801-bd1a-11c56fbcf252">
+  <producedTypes>
+    <objectType typeId="8de46f52-8958-412f-9425-caf5432f26c7" valueTypeId="80725fd7-1be1-43a1-9245-8484f80833fd"/>
+    <refType typeId="ded011c1-bd4f-401e-a2b7-d083ae7fc227" valueTypeId="992487ea-507e-454e-bbff-8d588ad1a2fa"/>
+    <selectionType typeId="555e70fd-f6e4-474e-9194-0aab9908265e" valueTypeId="b415ff1c-314b-42e2-9b0a-a3bd70df2e1f"/>
+    <listType typeId="e5df9d7f-a967-4d98-a2e4-6bc3c00a1eb9" valueTypeId="dd2f5fda-4a76-47bc-8c57-6a53959362b6"/>
+    <managerType typeId="0c33a687-4f3f-4de3-8515-bc747a8924b3" valueTypeId="c9cb5454-f906-4c55-93f8-5e5059fe2470"/>
+  </producedTypes>
+  <name>ДК_Должности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Должности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ДК_Должности.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.ДК_Должности.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Должность</value>
+  </objectPresentation>
+  <extendedObjectPresentation>
+    <key>ru</key>
+    <value>Должность</value>
+  </extendedObjectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Должности</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Должности</value>
+  </extendedListPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
