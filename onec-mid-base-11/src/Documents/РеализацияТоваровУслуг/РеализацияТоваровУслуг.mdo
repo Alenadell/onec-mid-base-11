@@ -229,7 +229,7 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <choiceParameterLinks>
-      <name>Контрагент</name>
+      <name>Отбор.Владелец</name>
       <field>Document.РеализацияТоваровУслуг.Attribute.Контрагент</field>
     </choiceParameterLinks>
     <fillValue xsi:type="core:UndefinedValue"/>
